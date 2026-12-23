@@ -41,3 +41,13 @@ test_that("Check ggplot", {
 test_that("Check plotly", {
     expect_true(any(class(p) %in% "plotly"))
 })
+
+test_that("Check plot_correlation_funnel emits no deprecation warnings", {
+    old_opt <- options(lifecycle_verbosity = "error")
+    on.exit(options(old_opt), add = TRUE)
+
+    expect_error(
+        ggplot2::ggplot_build(plot_correlation_funnel(marketing_correlated_tbl)),
+        NA
+    )
+})
