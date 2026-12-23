@@ -18,7 +18,7 @@ LazyData: true
 Depends:
     R (>= 3.1)
 Imports: 
-    ggplot2,
+    ggplot2 (>= 3.4.0),
     rlang,
     recipes,
     magrittr,

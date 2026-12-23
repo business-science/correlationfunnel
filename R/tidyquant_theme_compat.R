@@ -16,10 +16,10 @@ theme_tq <- function(base_size = 11, base_family = "") {
         theme(
 
             # Base Inherited Elements
-            line               =  element_line(colour = blue, size = 0.5, linetype = 1,
+            line               =  element_line(colour = blue, linewidth = 0.5, linetype = 1,
                                                lineend = "butt"),
             rect               =  element_rect(fill = white, colour = blue,
-                                               size = 0.5, linetype = 1),
+                                               linewidth = 0.5, linetype = 1),
             text               =  element_text(family = base_family, face = "plain",
                                                colour = blue, size = base_size,
                                                lineheight = 0.9, hjust = 0.5, vjust = 0.5, angle = 0,
@@ -28,14 +28,14 @@ theme_tq <- function(base_size = 11, base_family = "") {
             # Axes
             axis.line          = element_blank(),
             axis.text          = element_text(size = rel(0.8)),
-            axis.ticks         = element_line(color = grey, size = rel(1/3)),
+            axis.ticks         = element_line(color = grey, linewidth = rel(1/3)),
             axis.title         = element_text(size = rel(1.0)),
 
             # Panel
             panel.background   = element_rect(fill = white, color = NA),
-            panel.border       = element_rect(fill = NA, size = rel(1/2), color = blue),
-            panel.grid.major   = element_line(color = grey, size = rel(1/3)),
-            panel.grid.minor   = element_line(color = grey, size = rel(1/3)),
+            panel.border       = element_rect(fill = NA, linewidth = rel(1/2), color = blue),
+            panel.grid.major   = element_line(color = grey, linewidth = rel(1/3)),
+            panel.grid.minor   = element_line(color = grey, linewidth = rel(1/3)),
             panel.grid.minor.x = element_blank(),
             panel.spacing      = unit(.75, "cm"),
 
